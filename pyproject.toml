@@ -28,3 +28,6 @@ include = ["sdd*"]
 
 [tool.setuptools.package-data]
 sdd = ["pipeline.toml", "intake.yaml", "agents/*.md", "examples/*.py", "gates/*.py", "gates/*.toml", "static/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
